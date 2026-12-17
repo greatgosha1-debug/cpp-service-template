@@ -1,0 +1,5 @@
+{
+  "project_name": "sample-service",
+  "description": "A small dependency-free C++17 service skeleton.",
+  "version": "0.1.0"
+}
